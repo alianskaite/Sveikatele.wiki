@@ -33,6 +33,9 @@ Pagrindinės įgyvendintos techninės užduotys:
 * Sistemoje turėtų būti skiltis, kurioje būtų skelbiami tinklaraščio įrašai, susiję su sveikatingumu, mityba ir bendra savijauta.
 * Vartotojai turėtų turėti galimybę skaityti tinklaraščio įrašus.
 
+6. Motyvacinių frazių ratas
+* Pradiniame puslapyje vartotojas gali išsukti ratą, kuris pateiks motyvacinę dienos frazę.
+
 Nefunkciniai reikalavimai:
 * Patikimumas. Programa turi būti pilnai suderinta ir ištestuota, tačiau galimos retos klaidos.
 # Architektūra
