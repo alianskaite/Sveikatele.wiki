@@ -31,3 +31,6 @@ Pagrindinės įgyvendintos techninės užduotys:
 
 * Sistemoje turėtų būti skiltis, kurioje būtų skelbiami tinklaraščio įrašai, susiję su sveikatingumu, mityba ir bendra savijauta.
 * Vartotojai turėtų turėti galimybę skaityti tinklaraščio įrašus.
+
+Nefunkciniai reikalavimai:
+* Patikimumas. Programa turi būti pilnai suderinta ir ištestuota, tačiau galimos retos klaidos.
