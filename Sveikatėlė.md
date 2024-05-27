@@ -30,5 +30,4 @@ Pagrindinės įgyvendintos techninės užduotys:
 5. Tinklaraščio įrašai:
 
 * Sistemoje turėtų būti skiltis, kurioje būtų skelbiami tinklaraščio įrašai, susiję su sveikatingumu, mityba ir bendra savijauta.
-
 * Vartotojai turėtų turėti galimybę skaityti tinklaraščio įrašus.
