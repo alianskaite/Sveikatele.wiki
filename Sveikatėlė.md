@@ -27,3 +27,8 @@ Pagrindinės įgyvendintos techninės užduotys:
 * Sistemoje turėtų būti patogus meniu ir navigacijos sistema, kad būtų galima lengvai pasiekti įvairias funkcijas.
 * Navigacija turėtų būti intuityvi, su aiškiais pavadinimais.
 
+5. Tinklaraščio įrašai:
+
+* Sistemoje turėtų būti skiltis, kurioje būtų skelbiami tinklaraščio įrašai, susiję su sveikatingumu, mityba ir bendra savijauta.
+
+* Vartotojai turėtų turėti galimybę skaityti tinklaraščio įrašus.
