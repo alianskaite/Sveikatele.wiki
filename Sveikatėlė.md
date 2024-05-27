@@ -17,3 +17,13 @@ Pagrindinės įgyvendintos techninės užduotys:
 * Sistema turėtų palaikyti įvairių tipų treniruotes, pavyzdžiui, kardio, jėgos ir lankstumo pratimus.
 * Vartotojai turėtų galėti įvesti tokius rodiklius kaip svorį, pakartojimus ar serijas.
 * Turėtų būti galimybė kurti ir išsaugoti pasirinktas treniruotes (pratimus).
+
+3.Miego stebėjimas:
+* Vartotojai turėtų turėti galimybę stebėti savo miego režimą, įskaitant bendrą miego laiką ir miego kokybę.
+* Jie turėtų galėti įvesti tokius duomenis, kaip miego laikas, prabudimo laikas ir miego kokybės įvertinimą.
+
+4.Meniu ir navigacija:
+
+* Sistemoje turėtų būti patogus meniu ir navigacijos sistema, kad būtų galima lengvai pasiekti įvairias funkcijas.
+* Navigacija turėtų būti intuityvi, su aiškiais pavadinimais.
+
