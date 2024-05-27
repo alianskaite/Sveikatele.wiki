@@ -11,6 +11,7 @@ Pagrindinės įgyvendintos techninės užduotys:
 * Vartotojai turėtų turėti galimybę užregistruoti paskyrą.
 * Registruojantis turėtų būti reikalaujama pateikti pagrindinę informaciją.
 * Naudotojai turėtų galėti saugiai prisijungti naudodami savo prisijungimo duomenis.
+
 2.Treniruočių stebėjimas:
 * Vartotojai turėtų turėti galimybę stebėti savo treniruotes, įskaitant pratimo tipą, intensyvumą.
 * Sistema turėtų palaikyti įvairių tipų treniruotes, pavyzdžiui, kardio, jėgos ir lankstumo pratimus.
