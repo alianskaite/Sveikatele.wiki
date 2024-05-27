@@ -35,3 +35,4 @@ Pagrindinės įgyvendintos techninės užduotys:
 
 Nefunkciniai reikalavimai:
 * Patikimumas. Programa turi būti pilnai suderinta ir ištestuota, tačiau galimos retos klaidos.
+# Architektūra
