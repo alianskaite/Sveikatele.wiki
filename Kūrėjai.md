@@ -1,0 +1,1 @@
+Projekto autoriai Kauno Technologijos Universiteto, Informacinių sistemų grupių IFA-2/2 IR IFA-2/1 studentai: Kornelija Daukintytė, Gabija Alianskaitė, Timonas Krasauskas, Titas Jermakovas ir Emilis Vaicieka.
