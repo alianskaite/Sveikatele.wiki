@@ -53,3 +53,13 @@ Norint prisijungti ar prisiregistruoti prie sistemos, naudotojas turi suvesti at
 Prisijungęs prie sistemos vartotojas gali matyti meniu juostą, savo prisijungimo vardą ir turi galimybę atsijungti:
 ![image](https://github.com/alianskaite/Sveikatele/assets/163037661/215d6697-474c-46b5-a945-3fbb2847f49f)
 
+Pagrindiniame lange pasirinkus mygtuką "Dienos motyvacija", perkeliama į naują langą, kuriama, paspaudus mygtuką "Sukti" atsitiktinai sugeneruojama motyvacinė citata:
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/097f712b-46f2-4ede-ba22-18e11605915d)
+
+Meniu juostoje pasirinkus "Treniruotės", vartotojas perkeliamas į treniruočių suvestinės langą, kur gali registruoti ir matyti savo treniruotes:
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/47a77959-0883-4c80-8098-af31f00ce865)
+
+Meniu juostoje pasirinkus "Miegas", vartotojas perkeliamas į miego suvestinės langą, kuriame gali registruoti savo miego kokybę nurodant datą, trukmę ir įvertinimą. Kiekvieną užregistruotą įrašą taip pat galima redaguoti ar pašalinti.
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/eb3f8417-43db-4475-853d-bf75519725cb)
+
+
