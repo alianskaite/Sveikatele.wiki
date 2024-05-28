@@ -62,4 +62,10 @@ Meniu juostoje pasirinkus "Treniruotės", vartotojas perkeliamas į treniruoči�
 Meniu juostoje pasirinkus "Miegas", vartotojas perkeliamas į miego suvestinės langą, kuriame gali registruoti savo miego kokybę nurodant datą, trukmę ir įvertinimą. Kiekvieną užregistruotą įrašą taip pat galima redaguoti ar pašalinti.
 ![image](https://github.com/alianskaite/Sveikatele/assets/163037661/eb3f8417-43db-4475-853d-bf75519725cb)
 
+Meniu juostoje pasirinkus "Bendruomenė" skiltį, vartotojas nukreipiamas į langą, kuriame turi galimybę matyti visus administratorių paskelbtus tinklaraščio įrašus, paspaudus ant betkurio iš jų, galima matyti visą įrašo turinį:
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/69944fa8-8897-4b19-a1cb-da3b16debe2e)
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/1fbd0592-4ea2-4b52-a257-9e675ee63725)
+
+Meniu juostoje pasirinkus "Apie mus" skiltį, rodoma informacija apie aplikacijos kūrėjus:
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/c7c363f9-e9a8-4ea7-8a7b-bf229fb1a33a)
 
