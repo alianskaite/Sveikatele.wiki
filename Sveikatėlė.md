@@ -50,3 +50,6 @@ Norint prisijungti ar prisiregistruoti prie sistemos, naudotojas turi suvesti at
 ![image](https://github.com/alianskaite/Sveikatele/assets/163037661/382c0401-6a07-4345-a1ef-ff5d97a6c699)
 ![image](https://github.com/alianskaite/Sveikatele/assets/163037661/5535010d-0914-4ee0-8fe6-f3ebe6f3d3be)
 
+Prisijungęs prie sistemos vartotojas gali matyti meniu juostą, savo prisijungimo vardą ir turi galimybę atsijungti:
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/215d6697-474c-46b5-a945-3fbb2847f49f)
+
