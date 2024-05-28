@@ -44,7 +44,9 @@ Atidarius programą, inicializuojamas HomeController valdiklis, kuris atsakingas
 ![image](https://github.com/alianskaite/Sveikatele/assets/163037661/9b26206a-8bde-484b-a8e2-45e1ac0fe2ff)
 # Vartotojo dokumentacija
 Atsidarius internetinę aplikaciją, matomas pagrindinis puslapis be meniu, tačiau su prisijungimo ir registracijos mygtukais bei dienos citatos mygtuku:
-
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/96466b16-eda2-4e2f-ac7f-f34bd5323234)
 
 Norint prisijungti ar prisiregistruoti prie sistemos, naudotojas turi suvesti atitinkamus duomenis:
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/382c0401-6a07-4345-a1ef-ff5d97a6c699)
+![image](https://github.com/alianskaite/Sveikatele/assets/163037661/5535010d-0914-4ee0-8fe6-f3ebe6f3d3be)
 
