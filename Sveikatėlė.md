@@ -43,3 +43,4 @@ Atidarius programą, inicializuojamas HomeController valdiklis, kuris atsakingas
 # Testavimas
 ![image](https://github.com/alianskaite/Sveikatele/assets/163037661/9b26206a-8bde-484b-a8e2-45e1ac0fe2ff)
 # Vartotojo dokumentacija
+Atsidarius internetinę aplikaciją, matomas pagrindinis puslapis be meniu, tačiau su prisijungimo ir registracijos mygtukais bei dienos citatos mygtuku:
